@@ -1,8 +1,8 @@
 Welcome to the BrickHunter wiki!
 
-Installation
-Erste Benutzung
-Teileliste Importieren
-Preise Laden
-Warenkorb
+Installation<br>
+Erste Benutzung<br>
+Teileliste Importieren<br>
+Preise Laden<br>
+Warenkorb<br>
 Export

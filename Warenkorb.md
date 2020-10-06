@@ -1,5 +1,7 @@
 Hier werden nun die Teile je nach Verfügbarkeit und Preis in die Warenkörbe für den Steine & Teile und Pick a Brick Service sowie für BrickLink gemäss deinen Einstellungen verteilt.
 
+[Screenshot]
+
 ## Verteilung in die Warenkörbe
 Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten Preis zu haben ist, verfügt eine Position über gar keinen Preis wird er aber immer in der BrickLink Warenkorb gelegt. Ist ein Teil für zwei oder mehr Stellen zum gleichen Preis zu haben, entscheidet die Priorität der Einstellung. 
 
@@ -19,14 +21,20 @@ Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten
 * BL: BrickLink, PaB: Pick a Brick, SuT: Steine & Teile
 
 ## Einstellungen
+[screenshot]
+
 Bei gleichem Preis gewinnt der Warenkorb mit der höheren Priorität. Soll ein Warenkorb generell nicht verwendet werden, kann die in der Dropdownlist auch "Nicht verwenden" ausgewählt werden.
 
 Bei BrickLink kann man in der WantedList für jede Position auch die Anzahl Steine die man schon besitzt angeben (have). Ist die "WantedList-Have von Anzahl abziehen" Funktion aktiviert, so wird diese Anzahl von der Bestellposition abgezogen.
 
 ## Übersicht
+[screenshot]
 
 ## Steine & Teile
+[screenshot]
 
 ## Pick a Brick
+[screenshot]
 
 ## BrickLink
+[screenshot]

@@ -2,6 +2,7 @@
 Die Website www.lego.com aufrufen (und dich am besten gleich in deinen LEGO&reg;-Account einloggen.)
 
 ## Google Chrome
+Rechts neben der Adressleiste ist das Puzzel-Icon für die Erweiterungen zu sehen (siehe schwarzer Pfeil). Dieses angeklickt öffnet sich ein kleines Popupfenster in dem die Erweiterungen zu sehen sind. Jetzt kann der BrickHunter mit dem Pin-Symbol (roter Kreis) rechts neben die Adresszeile gepinnt werden. 
 
 ## Mozilla Firefox
 Rechts in der Adressleiste sollte nun das BrickHunter Icon (siehe Kreis) erscheinen.

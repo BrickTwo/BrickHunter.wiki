@@ -4,7 +4,7 @@ Welcome to the BrickHunter wiki!
 * [Installation](https://github.com/BrickTwo/BrickHunter/wiki/Installation)
 * [Erste Benutzung](https://github.com/BrickTwo/BrickHunter/wiki/Erste-Benutzung)
 * [Teileliste importieren](https://github.com/BrickTwo/BrickHunter/wiki/Teileliste-importieren)
-* [Preise laden](https://github.com/BrickTwo/BrickHunter/wiki/Preise-laden)
+* [Wanted List](https://github.com/BrickTwo/BrickHunter/wiki/Wanted-List)
 * [Warenkorb](https://github.com/BrickTwo/BrickHunter/wiki/Warenkorb)
 * [Export](https://github.com/BrickTwo/BrickHunter/wiki/Export)
 

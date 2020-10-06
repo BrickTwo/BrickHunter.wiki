@@ -4,18 +4,18 @@ Hier werden nun die Teile je nach Verfügbarkeit und Preis in die Warenkörbe f�
 Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten Preis zu haben ist, verfügt eine Position über gar keinen Preis wird er aber immer in der BrickLink Warenkorb gelegt. Ist ein Teil für zwei oder mehr Stellen zum gleichen Preis zu haben, entscheidet die Priorität der Einstellung. 
 
 ### Verteilung anhand der Standardeinstellung
-| BL* Max Preis | PaB* Preis | SuT* Preis | Sut* Warenkorb | PaB* Warenkorb | BL* Warenkorb |
+| BL* Max Preis | PaB* Preis | SuT* Preis | BL* Warenkorb | PaB* Warenkorb | BL* Warenkorb |
 |-:|-:|-:|:-:|:-:|:-:|
-|  |  |  |  |  | x |
-|  |  | 0.1 | x |  |  |
+|  |  |  | x |  |  |
+|  |  | 0.1 |  |  | x |
 |  | 0.1 |  |  | x |  |
-| 0.1 |  |  |  |  | x |
-|  | 0.1 | 0.2 | x |  |  |
+| 0.1 |  |  | x |  |  |
+|  | 0.1 | 0.2 |  |  | x |
 |  | 0.2 | 0.1 |  | x |  |
 |  | 0.2 | 0.2 |  | x |  |
-| 0.1 | 0.2 | 0.2 |  |  | x |
+| 0.1 | 0.2 | 0.2 | x |  |  |
 | 0.2 | 0.2 | 0.3 |  | x |  |
-| 0.2 | 0.2 | 0.2 | x |  |  |
+| 0.2 | 0.2 | 0.2 |  |  | x |
 * BL: BrickLink, PaB: Pick a Brick, SuT: Steine & Teile
 
 ## Einstellungen

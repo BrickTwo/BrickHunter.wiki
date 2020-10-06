@@ -9,7 +9,11 @@ Nachdem nun die WantedList in BrickHunter importiert ist stehen folgende Funktio
 
 ## Steineliste
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/wantedlist_bricklist.jpg)
-* #: Zeilennummer von 0 aufwärts
-* Id: BrickLink Teilenummer
-* Bild: Bild von BrickLink
-* Farbe: BrickLink Farbbezeichnung sowie die LEGO&reg; Bezeichnung unterhalb
+* **#:** Zeilennummer von 0 aufwärts
+* **Id:** BrickLink Teilenummer
+* **Bild:** Bild von BrickLink
+* **Farbe:** BrickLink Farbbezeichnung sowie die LEGO&reg; Bezeichnung unterhalb
+* **Anzahl:** Anzahl der Steine
+* **BrickLink Max Preis:** Anzeige des Max Preises aus der WantedList, mehr dazu unter Tipps & Tricks [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks#bricklink-preise)
+* **Pick a Brick:** Sofern das Teil beim Pick a Brick Service gefunden wurde, wird hier der Teilepreis in der Landeswährung deines ausgewählten Landes angezeigt. Darunter wird noch die Designnummer sowie Elementnummer angezeigt.
+* **Steine & Teile:** Sofern das Teil beim Steine & Teile Service gefunden wurde, wird hier der Teilepreis in der Landeswährung deines ausgewählten Landes angezeigt. Darunter wird noch die Designnummer sowie Elementnummer angezeigt.

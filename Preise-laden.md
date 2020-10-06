@@ -9,3 +9,7 @@ Nachdem nun die WantedList in BrickHunter importiert ist stehen folgende Funktio
 
 ## Steineliste
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/wantedlist_bricklist.jpg)
+* #: Zeilennummer von 0 aufwärts
+* Id: BrickLink Teilenummer
+* Bild: Bild von BrickLink
+* Farbe: BrickLink Farbbezeichnung sowie die LEGO&reg; Bezeichnung unterhalb

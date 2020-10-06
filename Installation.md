@@ -2,10 +2,10 @@ BrickHunter steht für die Browser Google Chrome und Mozilla Firefox zur Verfüg
 
 ## Google Chrome
 Für Google Chrome kann BrickHunter über folgenden Link installiert werden:
-https://chrome.google.com/webstore/detail/brickhunter/plhoblcmafoglbnhekjmegkknhifedne?hl=de
-(bitte dem Assistenten folgen)
+<br>https://chrome.google.com/webstore/detail/brickhunter/plhoblcmafoglbnhekjmegkknhifedne?hl=de
+<br>(bitte dem Assistenten folgen)
 
 ## Mozilla Firefox
 Für Mozilla Firefox kann BrickHunter über folgenden Link installiert werden:
-https://addons.mozilla.org/de/firefox/addon/brickhunter/
-(bitte dem Assistenten folgen)
+<br>https://addons.mozilla.org/de/firefox/addon/brickhunter/
+<br>(bitte dem Assistenten folgen)

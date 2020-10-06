@@ -2,12 +2,12 @@
 Die Website www.lego.com aufrufen (und dich am besten gleich in deinen LEGO&reg;-Account einloggen). Auf anderen Websites kann BrickHunter nicht geöffnet werden.
 
 ## Google Chrome
-Rechts neben der Adressleiste ist das Puzzel-Icon für die Erweiterungen zu sehen (siehe schwarzer Pfeil). Dieses angeklickt öffnet sich ein kleines Popupfenster in dem die Erweiterungen zu sehen sind. Jetzt kann der BrickHunter mit dem Pin-Symbol (roter Kreis) rechts neben die Adresszeile gepinnt werden.
+Rechts neben der Adressleiste ist das Puzzel-Icon für die Erweiterungen zu sehen. Dieses angeklickt öffnet sich ein kleines Popupfenster in dem die Erweiterungen zu sehen sind. Jetzt kann der BrickHunter mit dem Pin-Symbol rechts neben die Adresszeile gepinnt werden.
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/chrome_pin_extension.jpg)
 
 ## Mozilla Firefox
-Rechts in der Adressleiste sollte nun das BrickHunter Icon (siehe Kreis) erscheinen.
+Rechts in der Adressleiste sollte nun das BrickHunter Icon erscheinen.
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/firefox_open_extension.jpg)
 

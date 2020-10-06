@@ -1,4 +1,4 @@
-# Wie Starte ich BrickHunter
+# BrickHunter starten
 lego.com
 
 ## Google Chrome

@@ -1,4 +1,4 @@
 # BrickLink Preise
 - befüllen über BrickLink Funktion
-# Zusammen gebaute Stein
+# Verbundene Teile
 - nicht verwenden

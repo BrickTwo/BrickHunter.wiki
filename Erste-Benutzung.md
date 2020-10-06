@@ -1,5 +1,5 @@
 # BrickHunter starten
-lego.com
+lego.com aufrufen (und dich mit deinem LEGO&reg;-Account einloggen.)
 
 ## Google Chrome
 
@@ -8,9 +8,9 @@ Rechts in der Adressleiste sollte nun das BrickHunter Icon (siehe Kreis) erschei
 [Screenshot]
 Anschließend das Icon anklicken. Es öffnet sich ein Popup-Fenster.
 
-# Angabe des Wohnlandes
-Bei der ersten Benutzung muss du das Land auswählen in dem du Wohnst.
+# Angabe deines Landes
+Bei der ersten Benutzung von BrickHunter musst du das Land auswählen, in dem du Wohnst.
 
-**Wichtig:** Falls du hier nicht dein Wohnland angibst, wird deine Bestellung später im LEGO&reg; Shop in den Warenkorb des falschen Zielland gespeichert. Findest du dein Land aktuell nicht in der Liste finden, so kannst du BrickHunter aktuell nicht benutzen!
+**Wichtig:** Es ist zwingend erforderlich das Land anzugeben, welches auch bei deinem LEGO&reg;-Account angegeben ist. Andernfalls wird deine Bestellung später im LEGO&reg; Shop Warenkorb im falschen Zielland gespeichert. Solltest du dein Land aktuell nicht in der Liste finden, so kannst du BrickHunter leider (noch) nicht benutzen!
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/select_country.jpg)

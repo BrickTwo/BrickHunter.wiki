@@ -3,7 +3,7 @@ Hier werden nun die Teile je nach Verfügbarkeit und Preis in die Warenkörbe f�
 [Screenshot]
 
 ## Verteilung in die Warenkörbe
-Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten Preis zu haben ist, verfügt eine Position über gar keinen Preis wird er aber immer in der BrickLink Warenkorb gelegt. Ist ein Teil bei zwei oder mehr Shops zum gleichen Preis zu haben, entscheidet die Priorität aus den Einstellungen. 
+Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten Preis zu haben ist, verfügt eine Position über gar keinen Preis wird er aber immer in der BrickLink Warenkorb gelegt. Ist ein Teil bei zwei oder mehr Shops zum gleichen Preis zu haben, entscheidet die Priorität aus den Einstellungen. Standardmässig hat der Steine & Teile Service vor Pick a Brick und BrickLink die höchste Priorität.
 
 ### Verteilung anhand der Standardeinstellung
 | BL* Max Preis | PaB* Preis | SuT* Preis | BL* Warenkorb | PaB* Warenkorb | SuT* Warenkorb |

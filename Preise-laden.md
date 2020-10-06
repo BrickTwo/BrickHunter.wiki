@@ -1,5 +1,5 @@
 ## Funktionen
-Nachdem nun die WantedList in BrickHunter importiert ist stehen folgende Funktionen in der WantedList zur verfügung:
+Nachdem nun die WantedList in BrickHunter importiert ist stehen folgende Funktionen im WantedList-Berreich von BrickHunter zur verfügung:
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/wantedlist_functions.jpg)<br>
 * **Lade Preise:** Dieser Button ist nur aktiv, wenn in der List unterhalb Steine angezeigt werden. Damit werden alle bei LEGO&reg; verfügbaren Steine oder Teile geladen. Es werden dabei sowohl die Preise von Steine & Teile als auch die Pick a Brick geladen und in der entsprechenden Spalte dargestellt.

@@ -1,5 +1,6 @@
 # Export WantedList
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/export_wantedlist.jpg)
+
 Ein weiteres Feature des BrickHunters stellt die Funktion der Maximalpreis-Übertragung nach BrickLink.com dar. Hierbei werden die Preise je nach Auswahl (Steine & Teile oder Pick a Brick) als Maximalpreis in die WantedList übertragen.
 
 * **Download:** Hiermit kann man eine BrickLink konforme WantedList.xml herunterladen.

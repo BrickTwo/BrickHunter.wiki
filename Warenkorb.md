@@ -3,7 +3,7 @@ Hier werden nun die Teile je nach Verfügbarkeit und Preis in die Warenkörbe f�
 [Screenshot]
 
 ## Verteilung in die Warenkörbe
-Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten Preis zu haben ist, verfügt eine Position über gar keinen Preis wird er aber immer in der BrickLink Warenkorb gelegt. Ist ein Teil bei zwei oder mehr Shops zum gleichen Preis zu haben, entscheidet die Priorität aus den Einstellungen. Standardmässig hat der Steine & Teile Service vor Pick a Brick und BrickLink die höchste Priorität.
+Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten Preis zu haben ist. Verfügt eine Position über gar keinen Preis wird er aber immer in der BrickLink Warenkorb gelegt. Ist ein Teil bei zwei oder mehr Shops zum gleichen Preis zu haben, entscheidet die Priorität aus den Einstellungen. Standardmässig hat der Steine & Teile Service vor Pick a Brick und BrickLink die höchste Priorität.
 
 ### Verteilung anhand der Standardeinstellung
 | BL* Max Preis | PaB* Preis | SuT* Preis | BL* Warenkorb | PaB* Warenkorb | SuT* Warenkorb |
@@ -23,9 +23,9 @@ Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten
 ## Einstellungen
 [screenshot]
 
-Bei gleichem Preis gewinnt der Warenkorb mit der höheren Priorität. Soll ein Warenkorb generell nicht verwendet werden, kann die in der Dropdownlist auch "Nicht verwenden" ausgewählt werden.
+Bei gleichem Preis gewinnt der Warenkorb mit der höheren Priorität. Soll ein Warenkorb generell nicht verwendet werden, kann die in der Dropdownlist auch die Option "Nicht verwenden" ausgewählt werden.
 
-Bei BrickLink kann man in der WantedList für jede Position auch die Anzahl Steine die man schon besitzt angeben (have). Ist die "WantedList-Have von Anzahl abziehen" Funktion aktiviert, so wird diese Anzahl von der Bestellposition abgezogen.
+Bei BrickLink kann in der WantedList für jede Position auch die Anzahl Steine, welche man schon besitzt, angegeben (have) werden. Ist die "WantedList-Have von Anzahl abziehen" Funktion aktiviert, so wird diese Anzahl von der Bestellposition abgezogen.
 
 ## Übersicht
 [screenshot]

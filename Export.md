@@ -1,4 +1,4 @@
-#Export WantedList
+# Export WantedList
 Ein weiteres Feature des BrickHunters stellt die Funktion der Maximalpreis-Übertragung nach BrickLink.com dar. Hierbei werden die Preise je nach Auswahl (S&T oder PaB) als Maximalpreis in die WantedList übertragen. Über den Button „Export“ im dunklen Menübereich öffnet sich ein Untermenü. Beim Anklicken „WantedList“ wird das entsprechende Fenster geöffnet. Jetzt können noch verschiedene Einstellungen getroffen werden.
 
 Beim Eintragen der Preise in die WantedList klickt ihr den Button „Kopieren“ (roter Kreis) an. Jetzt sind die Preise und Teile in der Zwischenablage gespeichert und können nun über die Upload-Funktion in BrickLink.com eingelesen werden. Über den Button „Download“ kann u.a. eine .xml Datei erzeugt werden. 

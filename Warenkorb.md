@@ -1,7 +1,5 @@
 Hier werden nun die Teile je nach Verfügbarkeit und Preis in die Warenkörbe für den Steine & Teile und Pick a Brick Service sowie für BrickLink gemäss deinen Einstellungen verteilt.
 
-[Screenshot]
-
 ## Verteilung in die Warenkörbe
 Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten Preis zu haben ist. Verfügt eine Position über gar keinen Preis wird er aber immer in der BrickLink Warenkorb gelegt. Ist ein Teil bei zwei oder mehr Shops zum gleichen Preis zu haben, entscheidet die Priorität aus den Einstellungen. Standardmässig hat der Steine & Teile Service vor Pick a Brick und BrickLink die höchste Priorität.
 
@@ -21,20 +19,20 @@ Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten
 * BL: BrickLink, PaB: Pick a Brick, SuT: Steine & Teile
 
 ## Einstellungen
-[screenshot]
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_settings.jpg)
 
 Bei gleichem Preis gewinnt der Warenkorb mit der höheren Priorität. Soll ein Warenkorb generell nicht verwendet werden, kann die in der Dropdownlist auch die Option "Nicht verwenden" ausgewählt werden.
 
 Bei BrickLink kann in der WantedList für jede Position unter "have" auch die Anzahl Steine, welche man schon besitzt, angegeben werden. Ist die "WantedList-Have von Anzahl abziehen" Funktion aktiviert, so wird diese Anzahl von der Bestellposition abgezogen.
 
 ## Übersicht
-[screenshot]
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_overview.jpg)
 
 ## Steine & Teile
-[screenshot]
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_bricks_and_pieces.jpg)
 
 ## Pick a Brick
-[screenshot]
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_pick_a_brick.jpg)
 
 ## BrickLink
-[screenshot]
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_bricklink.jpg)

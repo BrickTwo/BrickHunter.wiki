@@ -36,6 +36,12 @@ Bei BrickLink kann in der WantedList für jede Position unter "have" auch die An
 * **BrickLink:** Anzahl Positionen die dem BrickLink Warenkorb zugeteilt wurden
 * **Total bei LEGO:** Total bei LEGO gefundene Positionen, entsprich der Anzahl Positionen aus Steine & Teile und Pick a Brick
 
+### Preis
+* Steine & Teile: Summe aller Menge * Preis aller Positionen aus dem Steine & Teile Warenkorb
+* Pick a Brick: Summe aller Menge * Preis aller Positionen aus dem Pick a Brick Warenkorb
+* BrickLink: Summe aller Menge * Preis aller Positionen aus dem BirckLink Warenkorb. **Achtung:** Währung entspricht der Einstellung auf BrickLink. Siehe auch Tipps & Tricks [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks#bricklink-preise)
+* Total: Summer aller Warenkörbe.
+
 ## Steine & Teile
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_bricks_and_pieces.jpg)
 

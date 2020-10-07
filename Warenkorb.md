@@ -37,16 +37,26 @@ Bei BrickLink kann in der WantedList für jede Position unter "have" auch die An
 * **Total bei LEGO:** Total bei LEGO gefundene Positionen, entsprich der Anzahl Positionen aus Steine & Teile und Pick a Brick
 
 ### Preis
-* Steine & Teile: Summe aller Menge * Preis aller Positionen aus dem Steine & Teile Warenkorb
-* Pick a Brick: Summe aller Menge * Preis aller Positionen aus dem Pick a Brick Warenkorb
-* BrickLink: Summe aller Menge * Preis aller Positionen aus dem BirckLink Warenkorb. **Achtung:** Währung entspricht der Einstellung auf BrickLink. Siehe auch Tipps & Tricks [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks#bricklink-preise)
-* Total: Summer aller Warenkörbe.
+* **Steine & Teile:** Summe aller Menge * Preis aller Positionen aus dem Steine & Teile Warenkorb
+* **Pick a Brick:** Summe aller Menge * Preis aller Positionen aus dem Pick a Brick Warenkorb
+* **BrickLink:** Summe aller Menge * Preis aller Positionen aus dem BirckLink Warenkorb. **Achtung:** Währung entspricht der Einstellung auf BrickLink. Siehe auch Tipps & Tricks [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks#bricklink-preise)
+* **Total:** Summer aller Warenkörbe.
 
 ## Steine & Teile
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_bricks_and_pieces.jpg)
+Hier werden alle Positionen angezeigt, welche dem Steine & Teile Warenkorb hinzugefügt wurden.
+**Achtung:** Aufgrund der Beschränkung im Steine & Teile Service, wird die Anzahl Teile pro Position auf **200** beschränkt.
+
+### Warenkorb füllen
+Hiermit wird der Warenkorb in LEGO&reg; Shop übertragen. Nach erfolgreiche Übermittlung wird man direkt zu dem Steine & Teile Service weitergeleitet. Hier unbedingt das gleiche Land wie im BrickHunter auswählen, ansonsten bleibt der Warenkorb bei LEGO&reg; leer.
+
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/lego_bricksAndPieces_service.png)
 
 ## Pick a Brick
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_pick_a_brick.jpg)
+Hier werden alle Positionen angezeigt, welche dem Pick a Brick Warenkorb hinzugefügt wurden.
+**Achtung:** Aufgrund der Beschränkung im Pick a Brick Service, wird die Anzahl Teile pro Position auf **999** beschränkt.
 
 ## BrickLink
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_bricklink.jpg)
+Hier werden alle Positionen angezeigt, welche dem BrickLink Warenkorb hinzugefügt wurden.

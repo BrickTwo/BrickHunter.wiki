@@ -26,3 +26,7 @@ Im nächsten Fenster können noch abschließende Änderungen vorgenommen werden.
 
 # Export CSV
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/export_csv.jpg)
+
+Hier kann die Liste in einem CSV Format heruntergeladen werden. Einfach zu exportierende Spalten auswählen und anschliessend zuunterst auf Download klicken. Mit der CSV Datei können nun z.B. weitere Auswertungen in Excel durchgeführt werden.
+
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/excel.jpg)

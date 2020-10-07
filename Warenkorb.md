@@ -82,3 +82,15 @@ Anzeige Allgemeiner Informationen
 ## BrickLink
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_bricklink.jpg)
 Hier werden alle Positionen angezeigt, welche dem BrickLink Warenkorb hinzugefügt wurden.
+
+### Download
+Hiermit kann man eine BrickLink konforme WantedList.xml herunterladen.
+
+### In Zwischenablage kopieren
+Hiermit wir eine BrickLink konforme WantesList XML für den direkten Upload bei BrickLink in die Zwischenablage kopiert. Weitere Infos zu diesem Vorgang unter [Export WantedList](https://github.com/BrickTwo/BrickHunter/wiki/Export#export-wantedlist).
+
+### Drucken
+Hiermit kann die Pick a Brick Liste ausgedruckt werden
+
+### Info
+Anzeige Allgemeiner Informationen

@@ -1,4 +1,4 @@
-Welcome to the BrickHunter wiki!
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/BrickHunter_small.png)
 
 ## Funktionen
 * [Installation](https://github.com/BrickTwo/BrickHunter/wiki/Installation)

@@ -21,12 +21,20 @@ Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten
 ## Einstellungen
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_settings.jpg)
 
+### Prio1-3
 Bei gleichem Preis gewinnt der Warenkorb mit der höheren Priorität. Soll ein Warenkorb generell nicht verwendet werden, kann die in der Dropdownlist auch die Option "Nicht verwenden" ausgewählt werden.
 
+### WantedList-Have von Anzahl abziehen
 Bei BrickLink kann in der WantedList für jede Position unter "have" auch die Anzahl Steine, welche man schon besitzt, angegeben werden. Ist die "WantedList-Have von Anzahl abziehen" Funktion aktiviert, so wird diese Anzahl von der Bestellposition abgezogen.
 
 ## Übersicht
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_overview.jpg)
+### Anzahl Positionen
+* **Wanted List:** Total Anzahl Positionen in der aktuell geladenen Wanted List
+* **Steine & Teile:** Anzahl Positionen die dem Steine & Teile Warenkorb zugeteilt wurden
+* **Pick a Brick:** Anzahl Positionen die dem Pick a Brick Warenkorb zugeteilt wurden
+* **BrickLink:** Anzahl Positionen die dem BrickLink Warenkorb zugeteilt wurden
+* **Total bei LEGO:** Total bei LEGO gefundene Positionen, entsprich der Anzahl Positionen aus Steine & Teile und Pick a Brick
 
 ## Steine & Teile
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_bricks_and_pieces.jpg)

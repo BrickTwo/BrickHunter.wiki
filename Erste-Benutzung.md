@@ -18,7 +18,7 @@ Bei der ersten Benutzung von BrickHunter musst du das Land auswählen, in dem du
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/select_country.jpg)
 
-**Wichtig:** Es ist zwingend erforderlich das Land anzugeben, welches auch bei deinem LEGO&reg;-Account angegeben ist. Andernfalls wird deine Bestellung später im LEGO&reg; Shop Warenkorb im falschen Zielland gespeichert. Solltest du dein Land aktuell nicht in der Liste finden, so kannst du BrickHunter leider (noch) nicht benutzen!
+**Wichtig:** Es ist zwingend erforderlich das Land anzugeben, welches auch bei deinem LEGO&reg;-Account angegeben ist. Andernfalls wird deine Bestellung später im LEGO&reg;-Shop Warenkorb im falschen Zielland gespeichert. Solltest du dein Land aktuell nicht in der Liste finden, so kannst du BrickHunter leider (noch) nicht benutzen!
 
 Das Land kann nachher jederzeit über das anklicken der Flagge im Menu geändert werden.
 

@@ -25,7 +25,7 @@ Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten
 Bei gleichem Preis gewinnt der Warenkorb mit der höheren Priorität. Soll ein Warenkorb generell nicht verwendet werden, kann die in der Dropdownlist auch die Option "Nicht verwenden" ausgewählt werden.
 
 ### WantedList-Have von Anzahl abziehen
-Bei BrickLink kann in der WantedList für jede Position unter "have" auch die Anzahl Steine, welche man schon besitzt, angegeben werden. Ist die "WantedList-Have von Anzahl abziehen" Funktion aktiviert, so wird diese Anzahl von der Bestellposition abgezogen.
+Bei BrickLink kann in der WantedList für jede Position unter "have" auch die Anzahl Steine, welche man schon besitzt, angegeben werden. Ist die "WantedList-Have von Anzahl abziehen" Funktion aktiviert, so wird diese Anzahl von der Bestellposition abgezogen. Ist die zu bestellende Menge nach dem Abzug 0, so wird die Position immer dem BrickLink Warenkorb zugeteilt.
 
 ## Übersicht
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_overview.jpg)

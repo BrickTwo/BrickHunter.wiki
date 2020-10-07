@@ -12,9 +12,9 @@ Grundsätzlich wird ein Teil in den Warenkorb gelegt, bei dem er zum niedrigsten
 |  |  | 0.1 |  |  | x |
 |  | 0.1 |  |  | x |  |
 | 0.1 |  |  | x |  |  |
-|  | 0.1 | 0.2 |  |  | x |
-|  | 0.2 | 0.1 |  | x |  |
-|  | 0.2 | 0.2 |  | x |  |
+|  | 0.1 | 0.2 |  | x |  |
+|  | 0.2 | 0.1 |  |  | x |
+|  | 0.2 | 0.2 |  |  | x |
 | 0.1 | 0.2 | 0.2 | x |  |  |
 | 0.2 | 0.2 | 0.3 |  | x |  |
 | 0.2 | 0.2 | 0.2 |  |  | x |

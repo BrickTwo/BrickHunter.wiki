@@ -44,18 +44,40 @@ Bei BrickLink kann in der WantedList für jede Position unter "have" auch die An
 
 ## Steine & Teile
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_bricks_and_pieces.jpg)
-Hier werden alle Positionen angezeigt, welche dem Steine & Teile Warenkorb hinzugefügt wurden.
+
+Hier werden alle Positionen angezeigt, welche dem Steine & Teile Warenkorb hinzugefügt wurden.<br>
 **Achtung:** Aufgrund der Beschränkung im Steine & Teile Service, wird die Anzahl Teile pro Position auf **200** beschränkt.
 
 ### Warenkorb füllen
-Hiermit wird der Warenkorb in LEGO&reg; Shop übertragen. Nach erfolgreiche Übermittlung wird man direkt zu dem Steine & Teile Service weitergeleitet. Hier unbedingt das gleiche Land wie im BrickHunter auswählen, ansonsten bleibt der Warenkorb bei LEGO&reg; leer.
+Hiermit wird der Warenkorb in den Steine & Teileservice im LEGO&reg; Shop übertragen. Nach erfolgreiche Übermittlung wird man direkt zu dem Steine & Teile Service weitergeleitet. Hier unbedingt das gleiche Land wie im BrickHunter auswählen, ansonsten bleibt der Warenkorb bei LEGO&reg; leer.
+**Achtung:** Vorher dem Warenkorb per Hand hinzugefügte Positionen werden bei diesem Vorgang überschrieben.
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/lego_bricksAndPieces_service.png)
+
+### Warenkorb leeren
+Hiermit wird der Warenkorb des Steine & Teile Service im LEGO&reg; Shop geleert.
+
+### Drucken
+Hiermit kann die Steine & Teile Liste ausgedruckt werden
+
+### Info
+Anzeige Allgemeiner Informationen
 
 ## Pick a Brick
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_pick_a_brick.jpg)
 Hier werden alle Positionen angezeigt, welche dem Pick a Brick Warenkorb hinzugefügt wurden.
 **Achtung:** Aufgrund der Beschränkung im Pick a Brick Service, wird die Anzahl Teile pro Position auf **999** beschränkt.
+### Warenkorb füllen
+Hiermit wird der Warenkorb dem Pick a Brick Service im LEGO&reg; Shop hinzugefügt. Nach erfolgreiche Übermittlung wird man direkt zum Pick a Brick Service weitergeleitet.
+
+### Warenkorb leeren
+Hiermit wird der Warenkorb des Pick a Brick Service im LEGO&reg; Shop geleert.
+
+### Drucken
+Hiermit kann die Pick a Brick Liste ausgedruckt werden
+
+### Info
+Anzeige Allgemeiner Informationen
 
 ## BrickLink
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/shopping_bricklink.jpg)

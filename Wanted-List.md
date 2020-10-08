@@ -1,4 +1,4 @@
-[Screenshot]
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/wantedlist.jpg)
 
 ## Funktionen
 Nachdem nun die [WantedList in BrickHunter importiert ist](https://github.com/BrickTwo/BrickHunter/wiki/Teileliste-importieren) stehen folgende Funktionen im WantedList-Berreich von BrickHunter zur verfügung:

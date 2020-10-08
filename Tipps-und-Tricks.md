@@ -1,1 +1,3 @@
-Verbinde Teile
+# Verbundene Teile
+
+Mitunter kommt es vor, dass einLEGO&reg; Baumeister Bricks/Teile aus mehreren einzelnen Teilen als Einzelteil (Im weiteren Verlauf „verbundene Teile“ genannt) ansieht (z.b._____/Screenshot). Für eine Bestellung bei LEGO&reg; muss das Teil jedoch in die jeweiligen Einzelteilen zerlegt und einzeln bestellt werden. BrickHunter kann solche verbundenen Teile nicht auffinden. Entsprechend sollte darauf geachtet werden, die jeweiligen Teile/Bricks so in die WantedList zu packen, wie diese auch bei LEGO&reg; zu finden sind.

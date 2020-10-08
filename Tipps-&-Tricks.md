@@ -26,6 +26,3 @@ Gewünschte Zeitperiode und Preisberechnung auswählen und mit "Apply" bestätig
 Wenn nun die WantedList in BrickHunter geladen wird, wird der BrickLink Preis angezeigt und beim verteilen in die Warenkörbe entsprechend berücksichtigt.
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/wantedlist_with_bricklink_prices.jpg)
-
-# Verbundene Teile
-Mitunter kommt es vor, dass für einen LEGO&reg; Baumeister Teile als Einzelteil angesehen werden, diese jedoch bei LEGO&reg; in Einzelteilen bestellt werden müssen und BrickHunter daher solche verbundene Teile nicht auffinden kann. Entsprechend sollte darauf geachtet werden, die jeweiligen Einzelteile in die WantedList zu packen.

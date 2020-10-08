@@ -9,7 +9,7 @@
 * [Export](https://github.com/BrickTwo/BrickHunter/wiki/Export)
 
 ## Tipps & Tricks
-* [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks#bricklink-preise)
-* [Verbundene Teile](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks#verbundene-teile)
+* [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks)
+* [Verbundene Teile](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks2)
 
 ## Workflows?

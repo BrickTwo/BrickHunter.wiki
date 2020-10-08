@@ -1,4 +1,3 @@
-# BrickLink Preise
 Damit BrickHunter auch die BrickLink Preise berücksichtigen kann, müssen diese zunächst bei BrickLink in die WantedList gefüllt werden. Dazu solltest du sicherstellen, dass BrickLink auf deine Landeswährung eingestellt ist. Gehe dazu unter "My BL" in die "Settings" und stelle dort die "Viewing Currency" auf deine Landeswährung ein. Anschliessend abspeichern mit "Apply changes".
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/bricklink_change_currency.jpg)

@@ -16,6 +16,6 @@ Nachdem nun die [WantedList in BrickHunter importiert ist](https://github.com/Br
 * **Bild:** Bild von BrickLink
 * **Farbe:** BrickLink Farbbezeichnung sowie die LEGO&reg; Bezeichnung unterhalb in eckiger Klammer
 * **Anzahl:** Anzahl der Steine und unterhalb sofern vorhanden die Anzahl "have".
-* **BrickLink Max Preis:** Anzeige des Max Preises aus der WantedList, mehr dazu unter Tipps & Tricks [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks#bricklink-preise)
+* **BrickLink Max Preis:** Anzeige des Max Preises aus der WantedList, mehr dazu unter [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/BrickLink-Preise)
 * **Pick a Brick:** Sofern das Teil beim Pick a Brick Service gefunden wurde, wird hier der Teilepreis in der Landeswährung deines ausgewählten Landes angezeigt. Darunter wird noch die Designnummer sowie Elementnummer angezeigt.
 * **Steine & Teile:** Sofern das Teil beim Steine & Teile Service gefunden wurde, wird hier der Teilepreis in der Landeswährung deines ausgewählten Landes angezeigt. Darunter wird noch die Designnummer sowie Elementnummer angezeigt.

@@ -10,6 +10,6 @@
 
 ## Tipps & Tricks
 * [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks)
-* [Verbundene Teile](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks2)
+* [Verbundene Teile](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks 2)
 
 ## Workflows?

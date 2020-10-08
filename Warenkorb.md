@@ -39,7 +39,7 @@ Bei BrickLink kann in der WantedList für jede Position unter "have" auch die An
 ### Preis
 * **Steine & Teile:** Summe aller Menge * Preis aller Positionen aus dem Steine & Teile Warenkorb
 * **Pick a Brick:** Summe aller Menge * Preis aller Positionen aus dem Pick a Brick Warenkorb
-* **BrickLink:** Summe aller Menge * Preis aller Positionen aus dem BirckLink Warenkorb. **Achtung:** Währung entspricht der Einstellung auf BrickLink. Siehe auch Tipps & Tricks [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/Tipps-&-Tricks#bricklink-preise)
+* **BrickLink:** Summe aller Menge * Preis aller Positionen aus dem BirckLink Warenkorb. **Achtung:** Währung entspricht der Einstellung auf BrickLink. Siehe auch [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/BrickLink-Preise)
 * **Total:** Summer aller Warenkörbe.
 
 ## Steine & Teile

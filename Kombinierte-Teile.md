@@ -1,0 +1,6 @@
+Mitunter kommt es vor, dass ein LEGO&reg; Baumeister Bricks/Teile aus mehreren einzelnen Teilen als Einzelteil (im weiteren Verlauf „kombinierte Teile“ genannt) ansieht, speziell wenn die WantedList aus einem [BrickLink Studio](https://www.bricklink.com/v3/studio/download.page) Projekt erstellt wurde. Für eine Bestellung bei LEGO&reg; muss das Teil jedoch in die jeweiligen Einzelteile zerlegt und einzeln bestellt werden. BrickHunter kann solche kombinierten Teile nicht auffinden. Entsprechend sollte darauf geachtet werden, die jeweiligen Teile/Bricks so in die WantedList zu packen, wie diese auch bei LEGO&reg; zu finden sind.
+
+### Beispiel
+Das [60592c01 1x2x2 Fenster mit Glas](https://www.bricklink.com/catalogItemInv.asp?P=60592c01) besteht aus den beiden Teilen [60592 1x2x2 Fensterrahmen](https://www.bricklink.com/v2/catalog/catalogitem.page?P=60592&idColor=0#T=C&C=0) sowie aus der [60601 Fensterscheibe](https://www.bricklink.com/v2/catalog/catalogitem.page?P=60601&idColor=12#T=C&C=12).
+
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/bricklink_60592c01.jpg)

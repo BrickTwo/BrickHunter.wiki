@@ -1,0 +1,2 @@
+# WantedList lässt sich unter Mozilla Firefox nicht laden
+Um die WantedList XML-Datei zu kopieren sollte sie in einem Texteditor geöffnet werden. Öffnet man die WantedList in einem Browser und kopiert sie von dort, kann BrickHunter die Liste nicht mehr laden, da Browser gerne für die Darstellung zusätzliche Zeichen mit einfügt.

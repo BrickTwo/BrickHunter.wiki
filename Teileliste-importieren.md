@@ -14,7 +14,7 @@ Im sich nun öffnenden Fenster „Öffnen“ die heruntergeladene WantedList aus
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/chrome_wantedlist_loaded.jpg)
 
 ## Mozilla Firefox
-Öffne deine zuvor heruntergeladene WantedList mit einem Editor, markiere den kompletten Inhalt (STRG + A) und kopiere diesen in die Zwischenablage (STRG + C).
+Öffne deine zuvor heruntergeladene WantedList mit einem Editor (**Achtung:** nicht in einem Broser öffnen, am besten Notepad oder was ähnliches), markiere den kompletten Inhalt (STRG + A) und kopiere diesen in die Zwischenablage (STRG + C).
 Der nächste Schritt wird wieder im BrickHunter ausgeführt. Beim Verlassen der LEGO®-Website wird das Popup-Fenster des BrickHunters geschlossen und muss neu geöffnet werden. Anschließend den blauen Button „WantedList“ anklicken.
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/firefox_upload_wantedlist.jpg)

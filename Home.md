@@ -11,3 +11,4 @@
 ## Tipps & Tricks
 * [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/BrickLink-Preise)
 * [Kombinierte Teile](https://github.com/BrickTwo/BrickHunter/wiki/Kombinierte-Teile)
+* [Problembehandlung](https://github.com/BrickTwo/BrickHunter/wiki/Problembehandlung)

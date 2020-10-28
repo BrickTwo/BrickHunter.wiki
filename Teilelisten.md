@@ -6,6 +6,17 @@
 # Übersicht der Teilelisten
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/partlist_overview.jpg)
 
+Anzeige aller importierten Teilelisten in BrickHunter. Pro Position werden dabei folgende Informationen angezeigt (v.l.n.r.):
+* **Warenkorb:** Ist das Häkchen aktiv, so wird die Teileliste später in der Warenkorbbildung mit einbezogen.
+* **Name:** Name der Teileliste.
+* **Anzahl Positionen:** Anzahl der Positionen.
+* **Aktualisierungsdatum:** Zeigt an, zu welchem Zeitpunkt die Verfügbarkeit und Preise geladen wurden.
+* **Mülleimer:** Damit kann eine Teileliste aus BrickHunter gelöscht werden.
+
+Farbliche Hinterlegung der Positionen:
+* **Orange Positionen:** Positionen mit einem Aktualisierungsdatum älter als 24 Stunden.
+* **Rote Positionen:** Positionen mit einem Aktualisierungsdatum älter als 48 Stunden. Diese Positionen werden nicht mehr im Warenkorb berücksichtigt auch wenn das Häkchen beim Warenkorb gesetzt ist.
+
 # Detailansicht einer Teileliste
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/partlist_detail.jpg)
 * **"Bleistift":** Damit kann der Name der Teileliste geändert werden.

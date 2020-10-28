@@ -13,6 +13,10 @@
 * **Abbrechen:** Damit kann der Preisladevorgang abgebrochen werden, z.B. wenn das laden lange bei 99% stehen bleibt. Sämtliche geladene Preise bleiben erhalten.
 * **Löschen:** Damit wird die Steineliste gelöscht.
 * **Drucken:** Hiermit kann die Steineliste ausgedruckt werden.
+* **Zuletzt aktualisiert:** Zeigt an, zu welchem Zeitpunkt die Verfügbarkeit und Preise geladen wurden.
+* **Pick a Brick**: Zeigt die Anzahl beim Pick a Brick Service gefundenen Positionen an.
+* **Steine & Teile**: Zeigt die Anzahl beim Steine & Teile Service gefundenen Positionen an.
+* **Total**: Zeigt die Positionsanzahl dieser Teileliste an.
 * **Warenkorb:** Ist das Häkchen aktiv, so wird die Teileliste später in der Warenkorbbildung mit einbezogen.
 
 ## Steineliste

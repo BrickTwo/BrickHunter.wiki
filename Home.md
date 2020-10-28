@@ -4,7 +4,7 @@
 * [Installation](https://github.com/BrickTwo/BrickHunter/wiki/Installation)
 * [Erste Benutzung](https://github.com/BrickTwo/BrickHunter/wiki/Erste-Benutzung)
 * [Import](https://github.com/BrickTwo/BrickHunter/wiki/Import)
-* [Wanted List](https://github.com/BrickTwo/BrickHunter/wiki/Wanted-List)
+* [Teilelisten](https://github.com/BrickTwo/BrickHunter/wiki/Teilelisten)
 * [Warenkorb](https://github.com/BrickTwo/BrickHunter/wiki/Warenkorb)
 * [Export](https://github.com/BrickTwo/BrickHunter/wiki/Export)
 * [Einstellungen](https://github.com/BrickTwo/BrickHunter/wiki/Einstellungen)

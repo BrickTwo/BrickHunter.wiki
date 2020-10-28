@@ -7,6 +7,7 @@
 * [Wanted List](https://github.com/BrickTwo/BrickHunter/wiki/Wanted-List)
 * [Warenkorb](https://github.com/BrickTwo/BrickHunter/wiki/Warenkorb)
 * [Export](https://github.com/BrickTwo/BrickHunter/wiki/Export)
+* [Einstellungen](https://github.com/BrickTwo/BrickHunter/wiki/Einstellungen)
 
 ## Tipps & Tricks
 * [BrickLink Preise](https://github.com/BrickTwo/BrickHunter/wiki/BrickLink-Preise)

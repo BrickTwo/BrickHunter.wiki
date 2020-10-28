@@ -1,4 +1,13 @@
-![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/wantedlist.jpg)
+# Inhaltsverzeichnis
+- [Übersicht der Teilelisten](https://github.com/BrickTwo/BrickHunter/wiki/Teilelisten#%C3%9Cbersicht-der-teilelisten)
+- [Detailansicht einer Teileliste](https://github.com/BrickTwo/BrickHunter/wiki/Teilelisten#detailansicht-einer-teileliste)
+    - [Steineliste](https://github.com/BrickTwo/BrickHunter/wiki/Teilelisten#steineliste)
+
+# Übersicht der Teilelisten
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/partlist_overview.jpg)
+
+# Detailansicht einer Teileliste
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/partlist_detail.jpg)
 
 ## Funktionen
 Nachdem nun die [WantedList in BrickHunter importiert ist](https://github.com/BrickTwo/BrickHunter/wiki/Teileliste-importieren) stehen folgende Funktionen im WantedList-Berreich von BrickHunter zur verfügung:
@@ -10,8 +19,7 @@ Nachdem nun die [WantedList in BrickHunter importiert ist](https://github.com/Br
 * **Drucken:** Hiermit kann die Steineliste ausgedruckt werden.
 
 ## Steineliste
-![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/wantedlist_bricklist.jpg)
-* **#:** Zeilennummer von 0 aufwärts
+![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/partlist_bricklist.jpg)
 * **Id:** BrickLink Teilenummer
 * **Bild:** Bild von BrickLink
 * **Farbe:** BrickLink Farbbezeichnung sowie die LEGO&reg; Bezeichnung unterhalb in eckiger Klammer

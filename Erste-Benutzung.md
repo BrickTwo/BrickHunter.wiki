@@ -13,15 +13,13 @@ Rechts in der Adressleiste sollte nun das BrickHunter Icon erscheinen.
 
 Anschließend das Icon anklicken. Es öffnet sich ein Popup-Fenster.
 
-# Angabe deines Landes
-Bei der ersten Benutzung von BrickHunter musst du das Land auswählen, in dem du Wohnst (z.B. Deutschland). 
+# Angabe deines Landes und Sprachen
+Bei der ersten Benutzung von BrickHunter musst du das Land auswählen, in dem du Wohnst (z.B. Deutschland) sowie die Sprachen die du auf der LEGO&reg; Website verwendest. Die Anzeigesprache von BrickHunter ist nicht von dieser Auswahl abhängig, sondern orientiert sich an der eingestellten Sprache des Browsers.
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/select_country.jpg)
 
-**Wichtig:** Es ist zwingend erforderlich das Land anzugeben, welches auch bei deinem LEGO&reg;-Account angegeben ist. Andernfalls wird deine Bestellung später im LEGO&reg;-Shop Warenkorb im falschen Zielland gespeichert. Solltest du dein Land aktuell nicht in der Liste finden, so kannst du BrickHunter leider (noch) nicht benutzen!
+**Wichtig:** Es ist zwingend erforderlich das Land sowie die Sprache anzugeben, welches auch bei deinem LEGO&reg;-Account angegeben ist. Andernfalls wird deine Bestellung später im LEGO&reg;-Shop Warenkorb im falschen Zielland gespeichert. Solltest du dein Land aktuell nicht in der Liste finden, so kannst du BrickHunter leider (noch) nicht benutzen!
 
-Das Land kann nachher jederzeit über das anklicken der Flagge im Menu geändert werden.
-
-![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/select_country_menu.jpg)
+Die Auswahl lässt sich nachher jederzeit in den [Einstellungen](https://github.com/BrickTwo/BrickHunter/wiki/Einstellungen)anpassen.
 
 Jetzt kann der BrickHunter verwendet werden!

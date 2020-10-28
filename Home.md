@@ -3,7 +3,7 @@
 ## Funktionen
 * [Installation](https://github.com/BrickTwo/BrickHunter/wiki/Installation)
 * [Erste Benutzung](https://github.com/BrickTwo/BrickHunter/wiki/Erste-Benutzung)
-* [Teileliste importieren](https://github.com/BrickTwo/BrickHunter/wiki/Teileliste-importieren)
+* [Import](https://github.com/BrickTwo/BrickHunter/wiki/Import)
 * [Wanted List](https://github.com/BrickTwo/BrickHunter/wiki/Wanted-List)
 * [Warenkorb](https://github.com/BrickTwo/BrickHunter/wiki/Warenkorb)
 * [Export](https://github.com/BrickTwo/BrickHunter/wiki/Export)

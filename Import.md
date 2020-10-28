@@ -1,9 +1,9 @@
 # Inhaltsverzeichnis
-- [BrickLink WantedList importieren](https://github.com/BrickTwo/BrickHunter/wiki/Teileliste-importieren#bricklink-wantedlist-importieren)
-    - [BrickLink WantedList herunterladen](https://github.com/BrickTwo/BrickHunter/wiki/Teileliste-importieren#bricklink-wantedlist-herunterladen)
-    - [WantedList importieren](https://github.com/BrickTwo/BrickHunter/wiki/Teileliste-importieren#wantedlist-importieren)
-        - [Google Chrome](https://github.com/BrickTwo/BrickHunter/wiki/Teileliste-importieren#google-chrome)
-        - [Mozilla Firefox](https://github.com/BrickTwo/BrickHunter/wiki/Teileliste-importieren#google-chrome)
+- [BrickLink WantedList importieren](https://github.com/BrickTwo/BrickHunter/wiki/Import#bricklink-wantedlist-importieren)
+    - [BrickLink WantedList herunterladen](https://github.com/BrickTwo/BrickHunter/wiki/Import#bricklink-wantedlist-herunterladen)
+    - [WantedList importieren](https://github.com/BrickTwo/BrickHunter/wiki/Import#wantedlist-importieren)
+        - [Google Chrome](https://github.com/BrickTwo/BrickHunter/wiki/Import#google-chrome)
+        - [Mozilla Firefox](https://github.com/BrickTwo/BrickHunter/wiki/Import#google-chrome)
 
 # BrickLink WantedList importieren
 ## BrickLink WantedList herunterladen

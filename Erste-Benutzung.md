@@ -13,7 +13,7 @@ Rechts in der Adressleiste sollte nun das BrickHunter Icon erscheinen.
 
 Anschließend das Icon anklicken. Es öffnet sich ein Popup-Fenster.
 
-# Angabe deines Landes und Sprachen
+# Angabe deines Landes und Sprache
 Bei der ersten Benutzung von BrickHunter musst du das Land auswählen, in dem du Wohnst (z.B. Deutschland) sowie die Sprachen die du auf der LEGO&reg; Website verwendest. Die Anzeigesprache von BrickHunter ist nicht von dieser Auswahl abhängig, sondern orientiert sich an der eingestellten Sprache des Browsers.
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/select_country.jpg)

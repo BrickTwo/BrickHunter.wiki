@@ -13,14 +13,15 @@
 Nachdem nun die [WantedList in BrickHunter importiert ist](https://github.com/BrickTwo/BrickHunter/wiki/Teileliste-importieren) stehen folgende Funktionen im WantedList-Berreich von BrickHunter zur verfügung:
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/wantedlist_functions.jpg)<br>
+* **"Bleistift:** Damit kann der Name der Teileliste geändert werden.
 * **Lade Preise:** Dieser Button ist nur aktiv, wenn in der List unterhalb Steine angezeigt werden. Damit werden alle bei LEGO&reg; verfügbaren Steine oder Teile geladen. Es werden dabei sowohl die Preise von Steine & Teile als auch die Pick a Brick geladen und in der entsprechenden Spalte dargestellt.
 * **Abbrechen:** Damit kann der Preisladevorgang abgebrochen werden, z.B. wenn das laden lange bei 99% stehen bleibt. Sämtliche geladene Preise bleiben erhalten.
-* **Leeren:** Damit wird die Steineliste geleert.
+* **Löschen:** Damit wird die Steineliste gelöscht.
 * **Drucken:** Hiermit kann die Steineliste ausgedruckt werden.
+* **Warenkorb:** Ist das Häkchen aktiv, so wird die Teileliste später in der Warenkorbbildung mit einbezogen.
 
 ## Steineliste
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/de/partlist_bricklist.jpg)
-* **Id:** BrickLink Teilenummer
 * **Bild:** Bild von BrickLink
 * **Farbe:** BrickLink Farbbezeichnung sowie die LEGO&reg; Bezeichnung unterhalb in eckiger Klammer
 * **Anzahl:** Anzahl der Steine und unterhalb sofern vorhanden die Anzahl "have".

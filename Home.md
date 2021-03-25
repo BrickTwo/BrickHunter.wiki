@@ -1,5 +1,6 @@
 ## 25.03.2021
 Eine neue Version der Dokumentation in Deutsch und Englisch befindet sich im Aufbau. [Link](https://bricktwo.net/brickhunter-dokumentation/?lang=de)
+
 A new version of the documentation in German and English is under construction. [Link](https://bricktwo.net/brickhunter-documentation/)
 
 ![](https://github.com/BrickTwo/BrickHunter/blob/master/wiki/images/BrickHunter_small.png)
